@@ -3,7 +3,9 @@
 
 ## Project URL
 
-https://webjada6889.github.io/personal-portfolio-/
+<!-- https://webjada6889.github.io/personal-portfolio-/ -->
+
+[https://webjada6889.github.io/personal-portfolio-](https://webjada6889.github.io/personal-portfolio-)
 
 ## Technologies Used
 
