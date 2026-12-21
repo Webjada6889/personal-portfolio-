@@ -1,16 +1,15 @@
-
 # Personal Portfolio Website
-
-A responsive personal portfolio built with HTML and CSS.
 
 ## Project URL
 
-https://webjada6889.github.io/personal-portfolio-
+https://webjada6889.github.io/personal-portfolio-/
 
 ## Technologies Used
-
-- HTML5
-- CSS3
+- HTML
+- CSS
 - Flexbox
 - CSS Grid
 - Responsive Design
+
+## Description
+A responsive personal portfolio website showcasing my skills, projects, and contact information.
